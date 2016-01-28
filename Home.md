@@ -1,6 +1,6 @@
 Welcome to the ManagedXZ wiki!
 
-# Aboud ManagedXZ
+# About ManagedXZ
 
 this is a simple .net wrapper for xz utils from http://tukaani.org/xz/
 
